@@ -1,0 +1,3 @@
+Badrinath = 2345, 80000, Lead
+Deepak = 3456, 70000, Developer
+Deepika = 4567, 60000, Tester
