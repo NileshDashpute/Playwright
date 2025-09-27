@@ -12,6 +12,6 @@ public class TC_001 extends Base
 	{
 		PlaywrightPracticePage playwrightPracticePage = new PlaywrightPracticePage(page);
 		playwrightPracticePage.clickOnHomeLink();
-		Thread.sleep(1000);
+		Thread.sleep(100);
 	}
 }
